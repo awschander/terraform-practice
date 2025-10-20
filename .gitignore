@@ -9,4 +9,5 @@ override.tf.json
 *_override.tf.json
 Day01/.terraform/
 Day01/.terraform/providers/registry.terraform.io/hashicorp/google/7.7.0/windows_amd64/terraform-provider-google_v7.7.0_x5.exe
+Day01/sa-id.json
 .terraform/providers/registry.terraform.io/hashicorp/google/7.7.0/windows_amd64/terraform-provider-google_v7.7.0_x5.exe
